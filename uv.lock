@@ -9,16 +9,15 @@ exclude-newer-span = "P1D"
 [options.exclude-newer-package]
 certifi = "2026-10-20T03:00:00Z"
 pillow = "2026-10-21T00:00:00Z"
+pympp = "2026-12-05T05:00:00Z"
 
 [manifest]
 overrides = [
-    { name = "aiohttp", specifier = "==3.14.5" },
     { name = "certifi", specifier = "==2026.10.19" },
     { name = "cryptography", specifier = "==50.0.0" },
     { name = "pillow", specifier = "==13.0.0" },
     { name = "pyjwt", specifier = "==2.15.0" },
     { name = "urllib3", specifier = "==2.8.0" },
-    { name = "yarl", specifier = "==1.25.1" },
 ]
 
 [[package]]
@@ -1056,7 +1055,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27,<0.29" },
-    { name = "pympp", extras = ["tempo"], specifier = ">=0.25,<0.26" },
+    { name = "pympp", extras = ["tempo"], specifier = ">=0.28,<0.29" },
     { name = "urllib3", specifier = ">=2.8,<3" },
 ]
 
@@ -1963,16 +1962,16 @@ wheels = [
 
 [[package]]
 name = "pympp"
-version = "0.25.0"
+version = "0.28.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
     { name = "rfc8785" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/d0/04686ab4faeee0dd780810645cc0db9911d6f153c6e76343be8f16696b54/pympp-0.25.0.tar.gz", hash = "sha256:ce93786a1b9e2a5ba36d04f9ac44ef514e9315a46914bab64b59578924b62a1f", size = 982358, upload-time = "2026-11-16T18:33:18.971Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/f6/5553f04175c8876e6b31bf780088a8473abbe7bf218c0c9fc84b9c7ce206/pympp-0.28.0.tar.gz", hash = "sha256:2e7bbc6ece2eb36a6a23b0033a22cef61799c47319fc05fc0be46fd8e6b99e3e", size = 1154172, upload-time = "2026-12-05T04:22:29.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/9a/a8b34d5fad18a7233d5246302fcc78f27d7be6d63c1e427d3a0789232306/pympp-0.25.0-py3-none-any.whl", hash = "sha256:109a430c630013c17c9961da38f9c51fa6cabdca834ea8c158491b1867b851f9", size = 457143, upload-time = "2026-11-16T18:33:17.315Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/15/65dc51e174aa183cf6211b044a9cde381f3504e72afe37ce39d88c03e7e4/pympp-0.28.0-py3-none-any.whl", hash = "sha256:52d79e860e4263369cda19fb2a73fa60c1707c7fd12783738a24877648e46cfc", size = 544014, upload-time = "2026-12-05T04:22:28.456Z" },
 ]
 
 [package.optional-dependencies]
