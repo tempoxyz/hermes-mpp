@@ -73,7 +73,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
     permissions:
       contents: read
       id-token: write
@@ -225,7 +225,7 @@ jobs:
               "tqdm==4.70.0"
               "urllib3==2.8.0"
               "uvicorn==0.52.4"
-              "yarl==1.24.5"
+              "yarl==1.25.1"
             )
           fi
           uv run --no-project python - <<'PY'
