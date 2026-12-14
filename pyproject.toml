@@ -7,12 +7,12 @@ name = "hermes-mpp"
 version = "0.1.3"
 description = "Transparent MPP payments for Hermes Agent HTTP traffic"
 readme = "README.md"
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.11,<3.15"
 license = "MIT"
 authors = [{ name = "Tempo" }]
 dependencies = [
     "httpx>=0.27,<0.29",
-    "pympp[tempo]>=0.11,<0.12",
+    "pympp[tempo]>=0.28,<0.29",
     "urllib3>=2.8,<3",
 ]
 
@@ -35,8 +35,8 @@ dev = [
 
 [tool.uv]
 exclude-newer = "1 day"
-# Allow the Pillow security release through the default dependency cooldown.
-exclude-newer-package = { certifi = "2026-10-20T03:00:00Z", pillow = "2026-10-21T00:00:00Z" }
+# Allow these releases through the default dependency cooldown.
+exclude-newer-package = { certifi = "2026-10-20T03:00:00Z", pillow = "2026-10-21T00:00:00Z", pympp = "2026-12-05T05:00:00Z" }
 override-dependencies = [
     "certifi==2026.10.19",
     # Hermes Agent 0.19 pins vulnerable versions in the development environment.
